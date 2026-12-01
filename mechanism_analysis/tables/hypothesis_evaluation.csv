@@ -1,0 +1,7 @@
+hypothesis,description,estimand,status,effect,lo95,hi95,n
+H1,Target mismatch,Matching minus localization Spearman (IG),PARTIALLY_SUPPORTED,0.3736007490838145,0.3445964997646135,0.3999082723891008,1089
+H2,Geometric verification,Association of inlier-set turnover with absolute error change,PARTIALLY_SUPPORTED,0.3204073180456135,0.2912068368695723,0.3483773559022167,1076
+H3,Spatial redundancy,Density within 0.10 query widths vs absolute utility,INCONCLUSIVE,0.000601968017297,-0.0197968616319305,0.0211204416230532,1070
+H4,Non-additivity,Mean absolute pair interaction (m),SUPPORTED,25.77296285816992,19.05587786809993,33.2994292410018,200
+H5,Score resolution,Five-bin minus continuous IG Spearman,PARTIALLY_SUPPORTED,-0.0017398370411183,-0.0055238113317979,0.0021566094856145,1089
+H6,Metric sensitivity,Displacement minus signed utility Spearman (IG),INCONCLUSIVE,-0.0227948780407908,-0.0513638448898964,0.0048402979328154,1089

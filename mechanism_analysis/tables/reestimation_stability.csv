@@ -1,0 +1,13 @@
+condition,measure,mean,median,lo95,hi95,n,missing,scenes
+A,maximum_displacement_m,0.0,0.0,0.0,0.0,30,0,30
+A,repeats,10.0,10.0,10.0,10.0,30,0,30
+A,failed,0.0,0.0,0.0,0.0,30,0,30
+D,maximum_displacement_m,0.0,0.0,0.0,0.0,30,0,30
+D,repeats,10.0,10.0,10.0,10.0,30,0,30
+D,failed,0.0,0.0,0.0,0.0,30,0,30
+C,maximum_displacement_m,0.0,0.0,0.0,0.0,23,0,23
+C,repeats,10.0,10.0,10.0,10.0,23,0,23
+C,failed,0.0,0.0,0.0,0.0,23,0,23
+B,maximum_displacement_m,0.0,0.0,0.0,0.0,7,0,7
+B,repeats,10.0,10.0,10.0,10.0,7,0,7
+B,failed,0.0,0.0,0.0,0.0,7,0,7

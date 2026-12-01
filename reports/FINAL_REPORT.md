@@ -164,3 +164,12 @@ RESEARCH_COMPLETED · 2026-12-01T15:20:22+09:00
 |    6 | integrated_gradients minus confidence           |  0.0038403  | -0.0185205  | 0.0283905 | 1063 | INCONCLUSIVE | Paired scene test, Holm p=1. All method contrasts in statistical_significance.csv. | One matcher and dataset. Exploratory contrasts. |
 
 공개 기록은 reports/GIT_PUBLICATION_REPORT.md 및 state/FINALIZATION_STATUS.json에 저장한다.
+
+
+## Mechanism Analysis
+
+The paired excess of IG correlation with matching over signed localization utility was 0.3736 [0.3446, 0.3999], n=1089. Matching utility correlated with localization utility at -0.0029 [-0.0242, 0.0182], n=1089. The paired IG-minus-random difference for 30% deletion was 33.5485 [-67.4001, 185.1192], n=1112 m (Holm p=0.00182).
+
+Within frames we compared fixed-inlier refits with robust fits on all candidates and on the original inliers. Pair and group interventions used the same 200 original and Oracle images. Quantization controls pooled midranks into equal-width percentile bins. Intervals resample scenes 2,000 times. The hypotheses are exploratory.
+
+[Mechanistic analysis and limitations](../mechanism_analysis/reports/FINAL_MECHANISM_REPORT.md)

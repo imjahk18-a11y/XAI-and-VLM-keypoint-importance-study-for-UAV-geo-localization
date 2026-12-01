@@ -1,0 +1,10 @@
+seed: 20261201
+bootstrap: 2000
+workers: 4
+pilot: 30
+pair_frames_per_condition: 200
+max_pairs: 100
+hours: 12
+max_new_gib: 5
+minimum_free_gib: 5
+retries: 3
