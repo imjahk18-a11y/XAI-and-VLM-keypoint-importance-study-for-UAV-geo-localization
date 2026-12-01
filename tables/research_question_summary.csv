@@ -1,0 +1,7 @@
+RQ,contrast,effect,lo95,hi95,n,assessment,interpretation,scope
+1,integrated_gradients vs leave-one-out utility,0.0084495179169573,-0.0084399913282638,0.0276145413835149,1089,INCONCLUSIVE,Positive association hypothesis. Frame means with scene-cluster interval.,One matcher and dataset. Exploratory contrasts.
+2,Qwen3-VL-4B-Instruct vs leave-one-out utility,0.0131310214898709,-0.0129671916405469,0.0397639635693999,1070,INCONCLUSIVE,Positive association hypothesis. Frame means with scene-cluster interval.,One matcher and dataset. Exploratory contrasts.
+3,integrated_gradients minus Qwen3-VL-4B-Instruct,-0.0043048974652685,-0.0349158382661534,0.0262656876360085,1063,INCONCLUSIVE,"Paired scene test, Holm p=1. All method contrasts in statistical_significance.csv.",One matcher and dataset. Exploratory contrasts.
+4,Oracle minus original change in IG minus 2B,-0.0216566825238613,-0.0994015808079193,0.0472177378098255,193,INCONCLUSIVE,Paired change in ranking gap conditional on selected control sample.,One matcher and dataset. Exploratory contrasts.
+5,Qwen3-VL-4B-Instruct minus Qwen3-VL-2B-Instruct,0.0182598614043329,-0.0153765285325394,0.0536265705895582,1063,INCONCLUSIVE,"Paired scene test, Holm p=1. All method contrasts in statistical_significance.csv.",One matcher and dataset. Exploratory contrasts.
+6,integrated_gradients minus confidence,0.0038402986571964,-0.0185205442733961,0.0283904802705038,1063,INCONCLUSIVE,"Paired scene test, Holm p=1. All method contrasts in statistical_significance.csv.",One matcher and dataset. Exploratory contrasts.
