@@ -59,3 +59,11 @@ The paired excess of IG correlation with matching over signed localization utili
 Within frames we compared fixed-inlier refits with robust fits on all candidates and on the original inliers. Pair and group interventions used the same 200 original and Oracle images. Quantization controls pooled midranks into equal-width percentile bins. Intervals resample scenes 2,000 times. The hypotheses are exploratory.
 
 [Mechanistic analysis and limitations](mechanism_analysis/reports/FINAL_MECHANISM_REPORT.md)
+
+## Research motivation and reproduction
+
+In paired images, replacing the selected block with an oracle changed IG correlation by -0.027 (95% CI -0.075 to 0.020, n=198). Across the original blocks, 2B, 4B and 8B had within-image tie rates of 38.8%, 45.9% and 67.6%. Ties limited score resolution, but five-bin IG quantization did not establish a reduction in mean correlation. Inlier turnover was associated with absolute error change. Spatial density gave little evidence of explaining single-point utility.
+
+The study tests six hypotheses covering target choice, geometric refitting, redundancy, interaction, score ties and alternative localization metrics. The pair/group controls reuse the same 200 frames in each tile condition. Distance nonlinearity and refitting both contribute to the measured departures from additivity. The analysis does not separate their causal shares.
+
+With the original private caches, iMatch environment and data layout restored, run `bash mechanism_analysis/run_autonomous.sh` from the study root. Inspect `mechanism_analysis/state/progress.json`. On the analysis server, `.venv/bin/python mechanism_analysis/tests/check_outputs.py` validates the generated outputs. The public repository includes aggregate CSVs, plots and methods. Replaying interventions requires the private caches.

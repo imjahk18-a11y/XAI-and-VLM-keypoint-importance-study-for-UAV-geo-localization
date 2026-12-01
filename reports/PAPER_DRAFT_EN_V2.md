@@ -156,6 +156,17 @@ Within frames we compared fixed-inlier refits with robust fits on all candidates
 
 IG 30% joint minus individual sum (m): -13.6691 [-37.4329, 4.4813], n=200. Distance nonlinearity also contributes to non-additivity. These interventions do not establish a unique underlying cause.
 
+In paired images, replacing the selected block with an oracle changed IG correlation by -0.027 (95% CI -0.075 to 0.020, n=198). Across the original blocks, 2B, 4B and 8B had within-image tie rates of 38.8%, 45.9% and 67.6%. Ties limited score resolution, but five-bin IG quantization did not establish a reduction in mean correlation. Inlier turnover was associated with absolute error change. Spatial density gave little evidence of explaining single-point utility.
+
+| target       |    mean |    lo95 |   hi95 |    n |
+|:-------------|--------:|--------:|-------:|-----:|
+| signed       |  0.0084 | -0.0089 | 0.0271 | 1089 |
+| absolute     | -0.0059 | -0.0268 | 0.0147 | 1089 |
+| displacement | -0.0143 | -0.0364 | 0.0071 | 1089 |
+| matching     |  0.3825 |  0.3608 | 0.4023 | 1092 |
+| projection   | -0.0165 | -0.0366 | 0.0026 | 1089 |
+| penalty50    |  0.0089 | -0.0082 | 0.0273 | 1089 |
+
 ## 9. Discussion
 
 Tile selection is strongly associated with absolute localization error. The paired interaction estimates how rankings change with the tile on the same frame. Small associations alone do not establish improvements over geometric controls, complementarity or equivalence. Scaling comparisons require common-frame estimates and costs.

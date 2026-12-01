@@ -102,4 +102,7 @@ def main():
     for path in [P/'README.md',P/'reports/FINAL_REPORT.md']:
         append(path,'Mechanism Analysis',en+'\n\n'+extra+'\n\n[Mechanistic analysis and limitations]('+('' if path.parent==P else '../')+'mechanism_analysis/reports/FINAL_MECHANISM_REPORT.md)')
     doc(R/'RESEARCH_CHECKLIST.md','# 후속 연구 체크리스트\n\n실험 0~6, 블록 조건 비교, 통계, 그래프, 문헌, V2 원고, README: COMPLETED. Git 결과는 GIT_PUBLICATION_REPORT.md와 state/FINALIZATION_STATUS.json에 기록한다.')
-if __name__=='__main__':main()
+if __name__=='__main__':
+    main()
+    from report_details import write
+    write()
