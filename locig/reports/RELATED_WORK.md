@@ -1,0 +1,18 @@
+# Related work
+
+- Mukund Sundararajan, Ankur Taly, Qiqi Yan (2017). Path integration and completeness. [Axiomatic Attribution for Deep Networks](https://arxiv.org/abs/1703.01365)
+- Ty Nguyen, Steven W. Chen, Shreyas S. Shivakumar, Camillo J. Taylor, Vijay Kumar (2017). Differentiable homography and image alignment. [Unsupervised Deep Homography: A Fast and Robust Homography Estimation Model](https://arxiv.org/abs/1709.03966)
+- Kwang Moo Yi et al. (2018). Differentiable weighted eight-point estimator. [Learning to Find Good Correspondences](https://openaccess.thecvf.com/content_cvpr_2018/papers/Yi_Learning_to_Find_CVPR_2018_paper.pdf)
+- Kornia contributors (online documentation). Prior public implementation of correspondence-weighted homography. [Weighted DLT and iteratively reweighted homography](https://kornia.readthedocs.io/en/stable/geometry.homography.html)
+- Eric Brachmann et al. (2017). Differentiable hypothesis choice for camera localization. [DSAC – Differentiable RANSAC for Camera Localization](https://arxiv.org/abs/1611.05705)
+- Eric Brachmann, Carsten Rother (2019). Learning sampling probabilities. [Neural-Guided RANSAC: Learning Where to Sample Model Hypotheses](https://openaccess.thecvf.com/content_ICCV_2019/html/Brachmann_Neural-Guided_RANSAC_Learning_Where_to_Sample_Model_Hypotheses_ICCV_2019_paper.html)
+- Paul-Edouard Sarlin et al. (2021). PixLoc aligns deep features through differentiable pose optimization. [Back to the Feature: Learning Robust Camera Localization from Pixels to Pose](https://openaccess.thecvf.com/content/CVPR2021/html/Sarlin_Back_to_the_Feature_Learning_Robust_Camera_Localization_From_Pixels_CVPR_2021_paper.html)
+- Qiyuan He, Linlin Yang, Kerui Gu, Qiuxia Lin, Angela Yao (2023). PoseIG studies image-pixel attribution for articulated pose. [Analyzing and Diagnosing Pose Estimation With Attributions](https://openaccess.thecvf.com/content/CVPR2023/papers/He_Analyzing_and_Diagnosing_Pose_Estimation_With_Attributions_CVPR_2023_paper.pdf)
+- Guangcong Zhang, Patricio A. Vela (2015). Observability-based selection. [Good Features to Track for Visual SLAM](https://doi.org/10.1109/CVPR.2015.7298743)
+- Yipu Zhao, Patricio A. Vela (2018). Max-logDet feature selection and accuracy. [Good Feature Selection for Least Squares Pose Optimization in VO/VSLAM](https://doi.org/10.1109/IROS.2018.8593641)
+- Konstantin Pakulev, Alexander Vakhitov, Gonzalo Ferrer (2025). Measurement error, repeatability and homography quality. [Good Keypoints for the Two-View Geometry Estimation Problem](https://arxiv.org/abs/2503.18767)
+- Pang Wei Koh, Percy Liang (2017). Local effect of observation reweighting. [Understanding Black-box Predictions via Influence Functions](https://proceedings.mlr.press/v70/koh17a.html)
+- Xudong Lu et al. (2025). Cross-view matching and language explanations. [GLEAM: Learning to Match and Explain in Cross-View Geo-Localization](https://arxiv.org/abs/2509.07450)
+- Zimin Xia, Chenghao Xu, Alexandre Alahi (2026). Depth-lifted local matches and geometric pose alignment. [Loc²: Interpretable Cross-View Localization via Depth-Lifted Local Feature Matching](https://openreview.net/forum?id=2ciXKn2UlS)
+- Yibin Ye, Xichao Teng, Shuo Chen, Xiaokai Song, Dongdong Guan, Qifeng Yu, Zhang Li (2026). Co-visibility and saliency already guide UAV keypoint ranking. [DECO: Depth-Guided Co-Visibility Reasoning for Low-Altitude UAV Visual Localization](https://arxiv.org/abs/2608.22289)
+- Richard Hartley and Andrew Zisserman (2004). Normalized DLT and first-order uncertainty of point transfer. [Multiple View Geometry in Computer Vision](https://www.robots.ox.ac.uk/~vgg/hzbook/).

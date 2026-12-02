@@ -1,0 +1,9 @@
+/state/
+/logs/
+__pycache__/
+.pytest_cache/
+*.npz
+*.npy
+*.jsonl
+/tables/baseline_reproduction.*
+/tables/cache_validation.*

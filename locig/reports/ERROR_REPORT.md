@@ -1,0 +1,3 @@
+# Error report
+
+The initial CPU-only index lacked a build dependency; installation succeeded using the PyPI and PyTorch CPU indexes. Optional Grad-CAM read failure stopped the first pilot before freeze. The reader was repaired, all results were recomputed under the final code digest, and the damaged optional inputs were retained as missing. The audit found 1,002 unreadable selected Grad-CAM files and 901 unreadable selected fidelity files. Core geometry passed for all 1,312 jobs. Twenty selected and one Oracle original pose failed. See the private optional error index and the aggregate optional audit.

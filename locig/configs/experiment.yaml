@@ -1,0 +1,22 @@
+seed: 20261202
+workers: 1
+phase_budget_hours: 12
+max_new_gib: 5
+min_free_gib: 5
+development_target: 200
+split_unit: flight
+pilot_frames: 30
+reference: confidence
+integration_steps: 16
+integration_grid: [8, 16, 32, 64]
+hard_fractions: [0, .05, .10, .20, .30, .50]
+weight_floor: .20
+max_shift_from_original_m: 16
+max_failure_increase_pp: 0.5
+max_mean_additional_seconds: 1
+rmse_reduction_target: .05
+median_reduction_target: .05
+recall20_gain_target: .02
+bootstrap_draws: 2000
+selection_rule: compare two M5 variants by minimum development RMSE, tie goes to attenuation
+evaluation_policy: freeze after development and evaluate held-out once even if development target missed

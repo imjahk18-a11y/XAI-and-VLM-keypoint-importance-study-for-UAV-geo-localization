@@ -1,0 +1,49 @@
+{
+  "code_sha256": "11f19f5786aad6bb679f351a2467df56018502118aa251db26b1fc7a0af7b6e1",
+  "method": "LocIG+Reliability",
+  "development_rmse": {
+    "Original": 819.2233787141279,
+    "Geometry": 819.157234002397,
+    "Jacobian+Reliability": 819.17961044611,
+    "LocIG+Reliability": 819.1838130755071,
+    "LocIG+Boost": 819.1896639157511
+  },
+  "config": {
+    "seed": 20261202,
+    "workers": 1,
+    "phase_budget_hours": 12,
+    "max_new_gib": 5,
+    "min_free_gib": 5,
+    "development_target": 200,
+    "split_unit": "flight",
+    "pilot_frames": 30,
+    "reference": "confidence",
+    "integration_steps": 16,
+    "integration_grid": [
+      8,
+      16,
+      32,
+      64
+    ],
+    "hard_fractions": [
+      0,
+      0.05,
+      0.1,
+      0.2,
+      0.3,
+      0.5
+    ],
+    "weight_floor": 0.2,
+    "max_shift_from_original_m": 16,
+    "max_failure_increase_pp": 0.5,
+    "max_mean_additional_seconds": 1,
+    "rmse_reduction_target": 0.05,
+    "median_reduction_target": 0.05,
+    "recall20_gain_target": 0.02,
+    "bootstrap_draws": 2000,
+    "selection_rule": "compare two M5 variants by minimum development RMSE, tie goes to attenuation",
+    "evaluation_policy": "freeze after development and evaluate held-out once even if development target missed"
+  },
+  "development_frames": 201,
+  "split_sha256": "128a29f1c22d201815475d42e4344cb72fa9d2f933f104f03ef4e018e8735429"
+}

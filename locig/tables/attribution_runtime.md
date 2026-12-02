@@ -1,0 +1,26 @@
+| condition   | split       | method             |   count |       mean |     median |
+|:------------|:------------|:-------------------|--------:|-----------:|-----------:|
+| oracle      | development | CoordinateJacobian |      41 | 0.0026498  | 0.0024739  |
+| oracle      | development | ExactLOO           |      41 | 0.00087579 | 0.0004996  |
+| oracle      | development | FiniteDifference   |      41 | 0.0015941  | 0.0008727  |
+| oracle      | development | Geometry           |      41 | 0.0007159  | 0.0005938  |
+| oracle      | development | LocIG              |      41 | 0.0017873  | 0.0016418  |
+| oracle      | development | Max-logDet         |      41 | 0.0064176  | 0.0021147  |
+| oracle      | heldout     | CoordinateJacobian |     158 | 0.0026553  | 0.0025746  |
+| oracle      | heldout     | ExactLOO           |     158 | 0.00082027 | 0.00046615 |
+| oracle      | heldout     | FiniteDifference   |     158 | 0.0015046  | 0.0007366  |
+| oracle      | heldout     | Geometry           |     158 | 0.00068325 | 0.00062185 |
+| oracle      | heldout     | LocIG              |     158 | 0.001819   | 0.0017047  |
+| oracle      | heldout     | Max-logDet         |     158 | 0.0058139  | 0.0018988  |
+| selected    | development | CoordinateJacobian |     189 | 0.0027398  | 0.0024617  |
+| selected    | development | ExactLOO           |     189 | 0.0005159  | 0.0001444  |
+| selected    | development | FiniteDifference   |     189 | 0.00090741 | 0.0001973  |
+| selected    | development | Geometry           |     189 | 0.00063556 | 0.0004762  |
+| selected    | development | LocIG              |     188 | 0.0018109  | 0.0015173  |
+| selected    | development | Max-logDet         |     189 | 0.0039418  | 0.0003198  |
+| selected    | heldout     | CoordinateJacobian |     903 | 0.0033187  | 0.0027837  |
+| selected    | heldout     | ExactLOO           |     903 | 0.00039121 | 0.0001716  |
+| selected    | heldout     | FiniteDifference   |     903 | 0.00070298 | 0.00024    |
+| selected    | heldout     | Geometry           |     903 | 0.00075578 | 0.0005689  |
+| selected    | heldout     | LocIG              |     898 | 0.0023278  | 0.0018427  |
+| selected    | heldout     | Max-logDet         |     903 | 0.0022087  | 0.0003658  |
